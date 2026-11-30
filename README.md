@@ -104,3 +104,22 @@ GitHub: https://github.com/Mohanaprasad28
 ---
 
 *INBOXMATE – Smarter Email Management with AI.*
+
+---
+
+## 📸 Project Screenshots
+
+### Smart Inbox
+AI-powered email classification with priority filtering.
+
+![Smart Inbox](screenshots/smart-inbox.png)
+
+### Sent Replies
+View successfully sent Gmail replies.
+
+![Sent Replies](screenshots/sent-replies.png)
+
+### Approval Management
+Review and manage AI-generated email replies.
+
+![Approvals](screenshots/approvals.png)
